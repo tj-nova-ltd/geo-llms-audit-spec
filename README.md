@@ -1,3 +1,5 @@
+<p align="center"><img src="./assets/banner.png" alt="geo-llms-audit-spec banner" width="100%" /></p>
+
 # GEO / AI Search Visibility Auditor, FixPack Generator & MCP Server
 
 > Zero-dependency Python CLI, GitHub Action, and **MCP Server** to measure and fix how ChatGPT Search, Perplexity, Claude Search, and Google AI Overviews discover and cite your site.
