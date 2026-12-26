@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geo-llms-audit"
+version = "1.1.0"
+description = "Zero-dependency GEO (Generative Engine Optimization) & AI Search visibility auditor, FixPack generator, GitHub Action, and MCP server."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "TJ NOVA LTD", email = "info@tjnovaltd.com" }]
+keywords = ["geo", "ai-search", "llms-txt", "robots-txt", "json-ld", "seo", "mcp"]
+
+[project.scripts]
+geo-audit = "geo_audit_cli:main"
+geo-audit-mcp = "mcp_server:main"
+
+[tool.setuptools]
+py-modules = ["geo_audit_cli", "mcp_server"]

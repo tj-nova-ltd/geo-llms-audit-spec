@@ -1,0 +1,24 @@
+name: "GEO AI Search Visibility Audit"
+description: "Audit any live URL for Generative Engine Optimization (AI bots, llms.txt, JSON-LD, metadata, sitemap) and enforce a minimum score in CI."
+author: "TJ NOVA LTD"
+inputs:
+  url:
+    description: "Target website URL to audit"
+    required: true
+  min-score:
+    description: "Minimum GEO score (0-100) required to pass"
+    required: false
+    default: "70"
+  format:
+    description: "Output format (table, markdown, json)"
+    required: false
+    default: "markdown"
+runs:
+  using: "composite"
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - name: Run GEO Audit
+      shell: bash
+      run: python "${{ github.action_path }}/geo_audit_cli.py" "${{ inputs.url }}" --format "${{ inputs.format }}" --min-score "${{ inputs.min-score }}"
