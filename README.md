@@ -3,6 +3,7 @@
 > Zero-dependency Python CLI, GitHub Action, and **MCP Server** to measure and fix how ChatGPT Search, Perplexity, Claude Search, and Google AI Overviews discover and cite your site.
 
 [![CI](https://github.com/tj-nova-ltd/geo-llms-audit-spec/actions/workflows/ci.yml/badge.svg)](https://github.com/tj-nova-ltd/geo-llms-audit-spec/actions/workflows/ci.yml)
+[![PyPI version](https://img.shields.io/pypi/v/geo-llms-audit.svg)](https://pypi.org/project/geo-llms-audit/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0f766e.svg)](./LICENSE)
 [![Findable Web App](https://img.shields.io/badge/Live_Web_Auditor-tjnova.shop-2563eb)](https://www.tjnova.shop/)
 
@@ -36,7 +37,7 @@ python geo_audit_cli.py https://example.com --min-score 80 --format markdown
 Or install as a package:
 
 ```bash
-pip install .
+pip install geo-llms-audit
 geo-audit https://example.com --format table
 ```
 
