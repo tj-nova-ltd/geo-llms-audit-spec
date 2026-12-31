@@ -8,6 +8,8 @@
 [![PyPI version](https://img.shields.io/pypi/v/geo-llms-audit.svg)](https://pypi.org/project/geo-llms-audit/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0f766e.svg)](./LICENSE)
 [![Findable Web App](https://img.shields.io/badge/Live_Web_Auditor-tjnova.shop-2563eb)](https://www.tjnova.shop/)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tj-nova-ltd-geo-llms-audit-spec-4410fa94/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tj-nova-ltd-geo-llms-audit-spec-4410fa94)
+
 
 ---
 
